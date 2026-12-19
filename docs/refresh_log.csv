@@ -223,3 +223,10 @@ run_utc,series,status,latest_obs,latest_value,n_obs
 2026-12-18 06:38:26,gdp,OK (FRED),2026-07-01,599455.9,131
 2026-12-18 06:38:26,unemp,OK (FRED),2026-10-01,2.4,862
 2026-12-18 06:38:26,reer,OK (FRED),2026-11-01,67.18,395
+2026-12-19 06:14:34,usdjpy,FAILED: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS,2026-12-11,161.33,14022
+2026-12-19 06:14:34,callrate,FAILED: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPM156N,2026-11-01,1.228,497
+2026-12-19 06:14:34,jgb10,OK (MOF),2026-12-17,2.701,10001
+2026-12-19 06:14:34,cpi,FAILED: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=JPNCPIALLMINMEI,2026-11-01,2.5237,851
+2026-12-19 06:14:34,gdp,FAILED: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=JPNRGDPEXP,2026-07-01,599455.9,131
+2026-12-19 06:14:34,unemp,FAILED: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPM156S,2026-10-01,2.4,862
+2026-12-19 06:14:34,reer,FAILED: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RBJPBIS,2026-11-01,67.18,395
